@@ -1,0 +1,4 @@
+.c-viewer__stage{overflow:hidden;border-radius:var(--radius);background:#000;height:min(70vh,500px);display:flex;align-items:center;justify-content:center}
+.c-viewer__stage:fullscreen{height:100vh;border-radius:0}
+.c-viewer__img{max-height:100%;touch-action:none;cursor:grab}
+.c-viewer__tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}

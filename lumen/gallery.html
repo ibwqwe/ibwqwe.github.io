@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Галерея — Lumen</title>
+<link rel="stylesheet" href="css/main.css">
+<script>if(location.protocol==='file:')addEventListener('DOMContentLoaded',()=>document.body.innerHTML='<p style="padding:2rem;font:16px sans-serif">Откройте сайт через локальный сервер (расширение Live Server в VS Code): браузер блокирует ES-модули при открытии файла напрямую.</p>')</script>
+</head>
+<body>
+<main class="o-container">
+<h1>Галерея</h1><div class="o-toolbar"><input id="q" placeholder="Поиск"><select id="cat"></select><select id="sort"><option value="">Сначала новые</option><option value="az">По названию</option></select><button id="add" class="c-btn c-btn--primary">+ Добавить работу</button></div><div id="grid" class="o-grid"></div><dialog id="dlg" class="c-modal"><form id="up" class="c-form"><h2>Новая работа</h2><input type="file" id="file" accept="image/*" required><input id="t" placeholder="Название" required><input id="a" placeholder="Автор" required><select id="c"></select><p id="msg" class="c-form__msg"></p><div class="c-form__actions"><button class="c-btn c-btn--primary">Сохранить</button><button type="button" id="x" class="c-btn">Отмена</button></div></form></dialog>
+</main>
+<script type="module" src="js/pages/gallery.js"></script>
+</body>
+</html>

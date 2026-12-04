@@ -1,0 +1,5 @@
+/* Объекты: каркас без оформления */
+.o-container{max-width:1200px;margin:auto;padding:var(--gap)}
+.o-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:var(--gap)}
+.o-toolbar{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
+.o-toolbar input{flex:1 1 150px}

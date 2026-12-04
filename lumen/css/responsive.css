@@ -1,0 +1,12 @@
+/* Адаптивность: mobile-first */
+@media(min-width:768px){
+.c-nav{display:flex;flex-direction:row;width:auto}
+.c-header__burger{display:none}
+.c-header__theme{order:4}
+.c-header{flex-wrap:nowrap}}
+@media(min-width:1024px){
+.o-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.o-container{padding:2rem}}
+@media(max-width:480px){
+.o-grid{grid-template-columns:1fr 1fr;gap:.5rem}
+.c-card__body{padding:.4rem}}

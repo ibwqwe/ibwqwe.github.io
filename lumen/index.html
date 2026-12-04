@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Главная — Lumen</title>
+<link rel="stylesheet" href="css/main.css">
+<script>if(location.protocol==='file:')addEventListener('DOMContentLoaded',()=>document.body.innerHTML='<p style="padding:2rem;font:16px sans-serif">Откройте сайт через локальный сервер (расширение Live Server в VS Code): браузер блокирует ES-модули при открытии файла напрямую.</p>')</script>
+</head>
+<body>
+<main class="o-container">
+<section class="c-hero"><h1 class="c-hero__title">Lumen</h1><p class="c-hero__text">Онлайн-галерея цифровых иллюстраций</p><a class="c-btn c-btn--primary" href="gallery.html">Смотреть галерею</a></section><div class="c-slider"><a id="slide" class="c-slider__slide"></a><button id="prev" class="c-slider__btn c-slider__btn--prev">‹</button><button id="next" class="c-slider__btn c-slider__btn--next">›</button></div><h2>Новинки</h2><div id="grid" class="o-grid"></div>
+</main>
+<script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

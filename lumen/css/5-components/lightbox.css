@@ -1,0 +1,7 @@
+.c-lightbox{width:min(96vw,1100px);max-height:96vh;padding:1rem;background:var(--color-surface);color:var(--color-text);border:0;border-radius:var(--radius)}
+.c-lightbox::backdrop{background:#000c}
+.c-lightbox .c-viewer__stage{height:min(55vh,700px)}
+.c-lightbox__close{float:right;margin-bottom:.5rem}
+.c-lightbox__nav{display:flex;justify-content:space-between;gap:.5rem}
+.c-strip{display:flex;gap:.5rem;overflow-x:auto;margin:.4rem 0}
+.c-strip__img{height:64px;aspect-ratio:4/3;object-fit:cover;border-radius:6px;cursor:pointer}

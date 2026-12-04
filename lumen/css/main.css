@@ -1,0 +1,14 @@
+/* Точка входа: слои ITCSS от общего к частному */
+@import "1-settings/variables.css";
+@import "2-generic/reset.css";
+@import "3-elements/base.css";
+@import "4-objects/layout.css";
+@import "5-components/header.css";
+@import "5-components/button.css";
+@import "5-components/card.css";
+@import "5-components/hero-slider.css";
+@import "5-components/viewer.css";
+@import "5-components/lightbox.css";
+@import "5-components/form-accordion.css";
+@import "6-utilities/helpers.css";
+@import "responsive.css";

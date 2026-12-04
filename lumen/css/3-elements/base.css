@@ -1,0 +1,6 @@
+/* Стили голых HTML-элементов */
+body{font:16px/1.5 var(--font-main);background:var(--color-bg);color:var(--color-text)}
+a{color:inherit}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;padding:.5rem .8rem;border-radius:8px;border:1px solid #8884;background:var(--color-surface);color:var(--color-text)}
+button{cursor:pointer}

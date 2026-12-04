@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О проекте — Lumen</title>
+<link rel="stylesheet" href="css/main.css">
+<script>if(location.protocol==='file:')addEventListener('DOMContentLoaded',()=>document.body.innerHTML='<p style="padding:2rem;font:16px sans-serif">Откройте сайт через локальный сервер (расширение Live Server в VS Code): браузер блокирует ES-модули при открытии файла напрямую.</p>')</script>
+</head>
+<body>
+<main class="o-container">
+<h1>О проекте</h1><p>Lumen — учебная клиентская часть сайта для интерактивного просмотра цифровых иллюстраций: галерея, просмотрщик с зумом, избранное и загрузка собственных работ. Данные хранятся в браузере (localStorage).</p><p>Иллюстрации взяты с Pixabay (лицензия Pixabay License). Автор, ссылка на оригинал и лицензия указаны на странице каждой работы.</p><h2>Обратная связь</h2><form id="cf" class="c-form c-form--contact"><input name="nm" placeholder="Имя"><input name="em" placeholder="Email"><textarea name="msg" placeholder="Сообщение" rows="4"></textarea><button class="c-btn c-btn--primary">Отправить</button><p id="res" class="c-form__msg"></p></form>
+</main>
+<script type="module" src="js/pages/form.js"></script>
+</body>
+</html>

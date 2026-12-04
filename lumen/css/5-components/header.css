@@ -1,0 +1,7 @@
+.c-header{position:sticky;top:0;z-index:5;background:var(--color-surface);display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.6rem 1rem}
+.c-header__logo{font-size:1.3rem;margin-right:auto}
+.c-nav{display:none;width:100%;flex-direction:column}
+.c-nav--open{display:flex}
+.c-nav__link{padding:.5rem;text-decoration:none}
+.c-nav__link--active{color:var(--color-accent)}
+.c-footer{text-align:center;padding:2rem;opacity:.6}
