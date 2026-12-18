@@ -1,4 +1,5 @@
 .c-hero{text-align:center;padding:2rem 1rem}
+.c-hero__text{margin-bottom:1.5rem}
 .c-hero__title{font-size:clamp(2.5rem,8vw,4.5rem);margin:0}
 .c-slider{position:relative}
 .c-slider__slide{display:block;cursor:pointer}

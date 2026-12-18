@@ -1,2 +1,8 @@
-.c-btn{text-decoration:none;display:inline-block}
-.c-btn--primary{background:var(--color-accent);color:#fff;border:0}
+/* Кнопка: одинаково оформляет и <a>, и <button> */
+.c-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;padding:.65rem 1.5rem;border:1px solid #8886;border-radius:var(--radius);background:var(--color-surface);color:var(--color-text);font:inherit;font-weight:600;line-height:1.2;text-align:center;text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s,transform .1s}
+.c-btn:hover{border-color:var(--color-accent)}
+.c-btn:active{transform:translateY(1px)}
+.c-btn:focus-visible{outline:3px solid var(--color-accent);outline-offset:3px}
+.c-btn:disabled{opacity:.5;cursor:not-allowed}
+.c-btn--primary{background:var(--color-accent);border-color:var(--color-accent);color:#fff}
+.c-btn--primary:hover{background:var(--color-accent-hover);border-color:var(--color-accent-hover)}
